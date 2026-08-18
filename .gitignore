@@ -26,6 +26,9 @@ application/logs/
 # Node
 node_modules/
 
+# Playwright MCP artifacts
+.playwright-mcp/
+
 # Misc
 *.swp
 *.swo
