@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+pubspec.lock
+*.iml
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-dependencies.lock
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
+android/local.properties
+android/app/google-services.json
+
+# PHP
+application/cache/
+application/logs/
+*.log
+
+# Node
+node_modules/
+
+# Misc
+*.swp
+*.swo
+*.tmp
+Thumbs.db
